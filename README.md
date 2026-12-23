@@ -546,3 +546,7 @@ With the GitHub CLI (`winget install GitHub.cli`), steps 2 and 3 are one command
 ## License
 
 [MIT](LICENSE) © 2026 Iustin Prodan
+
+---
+
+[Commit history](https://github.com/YUStulinu/Lumen/commits/main/) · [Contributors](https://github.com/YUStulinu/Lumen/graphs/contributors)
