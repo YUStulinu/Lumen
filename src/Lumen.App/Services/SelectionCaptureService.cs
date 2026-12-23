@@ -108,14 +108,15 @@ public sealed class SelectionCaptureService
     private async Task<string?> ReadWithUiAutomationAsync()
     {
         Task<string?> read = Task.Run(ReadSelectionFromFocusedElement);
-        Task finished = await Task.WhenAny(read, Task.Delay(UiAutomationTimeout));
-        if (finished != read)
+        try
+        {
+            return await read.WaitAsync(UiAutomationTimeout);
+        }
+        catch (TimeoutException) when (!read.IsFaulted)
         {
             _logger.LogInformation("UI Automation did not answer within {Timeout} ms", UiAutomationTimeout.TotalMilliseconds);
             return null;
         }
-
-        return await read;
     }
 
     private string? ReadSelectionFromFocusedElement()
