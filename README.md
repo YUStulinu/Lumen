@@ -73,7 +73,7 @@ The first screenshot is a real run: the selection was read through UI Automation
 ### 1. Build and run
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/Lumen.git
+git clone https://github.com/YUStulinu/Lumen.git
 cd Lumen
 dotnet build
 dotnet run --project src/Lumen.App
@@ -512,7 +512,7 @@ On <https://github.com/new>: name it `Lumen`, choose Public or Private, and **do
 **3. Connect and push**
 
 ```powershell
-git remote add origin https://github.com/YOUR-USERNAME/Lumen.git
+git remote add origin https://github.com/YUStulinu/Lumen.git
 git push -u origin main
 ```
 
@@ -520,7 +520,6 @@ Git opens a browser window to sign in the first time (Git Credential Manager com
 
 **4. After the push**
 
-* Replace `YOUR-USERNAME` in this README and in `installer/Lumen.iss`, then commit and push again.
 * The *Actions* tab shows the CI workflow building and testing the project.
 * To publish a release with the portable zip attached:
   ```powershell

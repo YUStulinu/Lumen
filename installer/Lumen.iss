@@ -16,7 +16,7 @@
 #define MyAppName "Lumen"
 #define MyAppPublisher "Iustin Prodan"
 #define MyAppExeName "Lumen.exe"
-#define MyAppUrl "https://github.com/YOUR-USERNAME/Lumen"
+#define MyAppUrl "https://github.com/YUStulinu/Lumen"
 
 [Setup]
 ; A fixed AppId lets future versions upgrade this installation in place. Never change it.
